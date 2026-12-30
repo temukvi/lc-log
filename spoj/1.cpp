@@ -1,3 +1,5 @@
+//https://www.spoj.com/RGB7/problems/RGB7002/
+
 #include <iostream>
 using namespace std;
 
